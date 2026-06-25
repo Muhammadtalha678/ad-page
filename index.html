@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click to Continue</title>
+    
+    <!-- Aapka Clickadilla Script Code Code (Head Me) -->
+    <script async src="https://js.wpadmngr.com/static/adManager.js" data-admpid="446046"></script>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .container {
+            text-align: center;
+            background: #1e1e1e;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            max-width: 400px;
+            width: 90%;
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 14px;
+            color: #aaaaaa;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            border: none;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>File is Ready</h1>
+        <p>Click the button below to stream or download your content.</p>
+        <!-- Is button par click karte hi ad trigger hoga -->
+        <button class="btn" id="triggerBtn">Click to Unlock Content</button>
+    </div>
+
+    <script>
+        // Localhost par full-screen click trigger karne ke liye
+        document.getElementById('triggerBtn').addEventListener('click', function() {
+            console.log("User clicked, Popunder triggered by Clickadilla script.");
+            // Aap chahein toh click ke baad kisi real page par redirect bhi karwa sakte hain:
+            // window.location.href = "https://google.com";
+        });
+    </script>
+
+</body>
+</html>
